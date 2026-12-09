@@ -18,6 +18,9 @@
         console.error('Reprobado')
     }
 */
+
+//-------------------
+
 /*
     let nino = true
 
@@ -27,6 +30,10 @@
         console.log('Niño malo')
     }
 */
+
+
+//-----------------
+
 /*
 const MAYORIA_EDAD = 18
 
@@ -38,6 +45,9 @@ if (edad >= 18 && carnet) {
 }
 */
 
+//--------------------
+
+/*
 let edad = prompt()
 
 if (edad<20) {
@@ -47,4 +57,42 @@ if (edad<20) {
 } else {
     console.log('viejo')
 }
+*/
+
+//---------------
+
+/*
+function saludar(nombre) {
+    console.log('Hola, ' + nombre)
+}
+
+saludar('Pedro')
+*/
+
+//---------------
+
+/*
+let nombre = prompt('Tu nombre')
+let edad = prompt('Tu edad')
+
+function nombrada(n, e) {
+    console.log(`Tu nombre es ${n}, y tienes ${e} años.`)
+}
+
+nombrada(nombre, edad)
+
+*/
+
+let nombre = prompt("Tu nombre")
+
+function persona(n) {
+    if (n=='Pedro') {
+        console.log('Eres el profe')
+    } else if (n=='Emerson') {
+        console.log('Eres alumno estrella')
+    } else 
+        console.log('Eres alumno')
+}   
+
+persona(nombre)
 
